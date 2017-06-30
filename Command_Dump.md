@@ -5,7 +5,7 @@ minamo.exe -cmd=dump -config=./configs_dev/local.json
 ```
 
 ```
-C:\Users\haruna\go\src\github.com\5minlab\minamo>minamo.exe -cmd=dump -config=./configs/win32_steamvr_dev.json
+$ minamo.exe -cmd=dump -config=./configs/win32_steamvr_dev.json
 (*main.Config)(0xc0420b0000)({
  UnityPath: (string) (len=30) "C:\\Program Files\\Unity-5.6.1p1",
  ProjectPath: (string) (len=25) "./UnityProject_Standalone",
